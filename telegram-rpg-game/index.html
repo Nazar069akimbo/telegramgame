@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Лабиринт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Лабиринт Тьмы</h1>
+        <div id="game-log" class="log"></div>
+        <div id="stats" class="stats">
+            <p>Здоровье: <span id="health">100</span></p>
+            <p>Атака: <span id="attack">10</span></p>
+            <p>Уровень: <span id="level">1</span></p>
+            <p>Опыт: <span id="exp">0</span>/100</p>
+        </div>
+        <div id="actions" class="actions">
+            <button onclick="moveForward()">Вперёд</button>
+            <button onclick="attack()" disabled id="attack-btn">Атаковать</button>
+            <button onclick="heal()">Лечиться</button>
+        </div>
+        <div id="monster-view" class="monster"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
